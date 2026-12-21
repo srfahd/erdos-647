@@ -10,3 +10,4 @@ for p in 41 43; do
   build/confirm build/classes.txt "$p" 104 200 > "build/expected$p"
 done
 python3 audit.py
+python3 shifts.py
