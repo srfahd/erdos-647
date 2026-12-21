@@ -13,3 +13,4 @@ python3 audit.py
 python3 shifts.py
 python3 elementary.py >build/factors.json
 cmp results/factors.json build/factors.json
+python3 test_audit.py
