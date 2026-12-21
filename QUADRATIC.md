@@ -8,6 +8,8 @@ $$
 $$
 The same result holds for linear $P$ with $E\ne0$. For example, take $P(z)=360360(z^2+1)$ and $D=\sqrt T$, $a=2$. In any interval of $X$ arguments this gives $\gg\sqrt{\log X}$ violations in the indicated band outside $O(X\exp(-c\sqrt{\log X}))$ exceptions. This family already satisfies the necessary divisibility condition $360360\mid n$.
 
+[Foundation-0](https://github.com/Foundation-0/math0/blob/ca16aab2febb907aac79e873262db78d5e55801a/studies/erdos-open-progress/erdos-647/sieve/AP.md) treats progressions. [Tobygodat](https://github.com/tobygodat/theorem-proofs/blob/6d32860e9700edfd15b013ccbcff0e911b45ae1f/erdos-647/research/second/algebra/quadratics.md) studies fixed windows for scaled squares minus a constant. Here the number of shifts grows, and the exceptional set is measured over the arguments of a varying polynomial.
+
 ### Discriminants and prime blocks
 
 Retain the notation $K,Q,R,y$ of the moving-band proof. Use the primes
@@ -64,4 +66,4 @@ Finally, in Section 4 a compatible monomial involving $s$ distinct primes select
 
 Take $Y=\lfloor T^5\rfloor$, $h=\operatorname{lcm}(1,\ldots,Y)$, and $n_t=360360(ht)^2$ for $X<t\le 2X$. Then $\log h\le Y\log Y\le T^6$ eventually. If $1\le d\le Y$ divides $n_t-j$, then $d\mid j$, so $2\tau(d)\le 2\tau(j)\le j+2$. Each proper divisor is at most $j/2$, so $\tau(j)\le 1+j/2$. In fact $\#\{d\le Y:d\mid n_t-j\}\le\tau(j)$ because every such $d$ divides $j$. Doubling the entire truncated count cannot exclude $n_t$ at any shift.
 
-Yet with $a=2$ and $D=\sqrt T$, all but $O(X\exp(-c\sqrt T))$ of these arguments give at least $c\sqrt T$ shifts with $\tau(n_t-j)>2j$. Each such shift has $j\le V\le Y$ so $j\mid h$ and $h\mid n_t/j$. The factor $n_t/j-1$ is coprime to every prime at most $Y$. It follows that $\tau(n_t/j-1)>2j/\tau(j)$. Thus the obstruction can be forced beyond a growing divisor cutoff even on this sparse sequence.
+Yet with $a=2$ and $D=\sqrt T$, all but $O(X\exp(-c\sqrt T))$ of these arguments give at least $c\sqrt T$ shifts with $\tau(n_t-j)>2j$. Each of these shifts counted by $U$ has $j\le V\le Y$ so $j\mid h$ and $h\mid n_t/j$. The factor $n_t/j-1$ is coprime to every prime at most $Y$. It follows that $\tau(n_t/j-1)>2j/\tau(j)$. Thus the obstruction can be forced beyond a growing divisor cutoff even on this sparse sequence.

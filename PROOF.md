@@ -70,6 +70,13 @@ This proves the finite claim subject to the exhaustive computation. A separate [
 
 ## 5. Reproduction and limits
 
+| Last lift prime | Lifts | 64-bit words | Positions before remaining primes | Post-sieve count | CHECK | Seconds |
+|---|---:|---:|---:|---:|---:|---:|
+| [41](results/r41.txt) | 1,486,548,155 | 2,544,970,441,360 | 162,864,625,301,512 | 1,465,551,219 | 22 | 412.981 |
+| [43](results/r43.txt) | 1,616,283,814 | 2,639,391,468,262 | 168,842,124,112,004 | 1,465,551,219 | 22 | 417.709 |
+
+The per-class survivor counts, sums and sums of squares agree on all 24,789 rows, as do the ordered lists of 22 CHECK values. A serial host computation with native remainder matched five production rows and a control row containing Sota's 12775179483099273960720. Both full scans ran on the same RTX 4090.
+
 See [README](README.md) for commands. The per-row columns are residue, lifts, nonempty word slots before applying bit masks, positions, survivors, sum of surviving multipliers and sum of their squares. The last two columns use unsigned wraparound. CHECK records precede their associated rows. END records contain the two bounds in units of $10^{21}$, last lift prime, row count, total lifts, words, positions, survivors and count needing separate checks. An exit status of 4 means these checks are required.
 
 The small audit recomputes the domain by independent methods, tests the 80-shift restriction and checks all exceptional certificates. The second traversal changes both step and bit partition but uses the same program and device. Equal aggregate sums and squares cannot prove equality of two sets. Full verification requires replay of the actual sieve and host tests or an independent exhaustive program. This is a computer-assisted argument relying on the code, GMP, compilers and hardware. There is no Lean verification of the full traversal.
