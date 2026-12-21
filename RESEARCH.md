@@ -55,3 +55,9 @@ Both traversals are complete. The [finite claim](PROOF.md) is supported by match
 **Blocker for the full question.** A positive answer needs one witness. A negative answer needs an argument covering unbounded centres. Our finite tests miss some infinite families beyond the search range, and the upper bound for the exceptional count tends to infinity. Neither result closes that gap.
 
 **Next mathematical step.** For the 80 fixed shifts, determine the strongest unconditional upper bound on the number of simultaneous survivors using their forced prime cofactors. To extend the present method to an impossibility proof one would also need a way to control the survivors as the shift set grows. The present work is ready to submit as partial.
+
+## Submission — TA3EYP
+
+On 21 December 2026, Erdős Problem a Day confirmed receipt of a **partial result** for #647 under Fahd Afwallah. The site displayed “RECEIVED · TA3EYP” and placed it in the review queue. Publication was authorized. The [prospective public page](https://erdosproblemaday.com/submission/ta3eyp) is conditional on publication. Receipt is not a verdict.
+
+The submission points to [immutable revision 288b28e](https://github.com/srfahd/erdos-647/tree/288b28e9385bf69381248f3708c2d39fe8a0df10), including PROOF.md, BANDS.md, QUADRATIC.md and RANK.md. It identifies the finite exclusion and quadratic theorem as the primary checks, discloses the use of OpenAI Codex (GPT-6) and subagents, and specifies that the two traversals shared hardware and source. A fresh public clone of this exact revision passed bash check.sh before submission. The next review step is to compare any outside reproduction with the published per-row data and investigate the first discrepancy, if any.
