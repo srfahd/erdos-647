@@ -27,7 +27,7 @@ $$
  \#\{n\in I: U(n)<c M\}\le C X\exp\big(-c\min(M,T/D)\big).
 $$
 
-For $D$ comparable to $T$, the exceptional-set estimate can be trivial. Each counted shift violates the inequality of Erdős and Selfridge for large $X$. The exception bound grows without bound, leaving open whether any single $n>24$ passes all the original tests.
+The exceptional-set estimate is useful when both $M$ and $T/D$ grow. It can be trivial when $D$ is comparable to $T$ or when $f(a)\le 0$. Each counted shift violates the inequality of Erdős and Selfridge for large $X$. The exception bound grows without bound, leaving open whether any single $n>24$ passes all the original tests.
 
 ### Consequences
 
@@ -38,7 +38,7 @@ $$
 $$
 
 * More generally, take $|u|\le(\log T)^{1/6}$ and put $D=\sqrt T\exp(u^2/4)\sqrt{1+|u|}$, $a=2+u\sqrt{2/L}$. Then $f(a)L=L-u^2/2+O(|u|^3/\sqrt L)=L-u^2/2+O(1)$. Thus $M\asymp T/D\asymp G$ where $G=\sqrt T\exp(-u^2/4)/\sqrt{1+|u|}$. In the stated band starting at $2^{\lceil 2L+u\sqrt{2L}\rceil}$, at least $cG$ shifts work outside $O(X\exp(-cG))$ exceptions, with absolute constants uniform in $u$.
-* For fixed $a\ne2$, the result applies even in a bounded number of dyadic blocks. For instance $a=3$, $D=\sqrt T$ gives a single block, with $M\asymp T^{(2+3\log(2/3))/2}/\sqrt{\log T}$.
+* For fixed $a\ne2$ with $f(a)>0$ and $D=o(T)$, the result applies even in a bounded number of dyadic blocks. For instance $a=3$, $D=\sqrt T$ gives a single block, with $M\asymp T^{(2+3\log(2/3))/2}/\sqrt{\log T}$.
 * For $a=2$ and $\sqrt T\le D\le T$ there are $\gg D$ such shifts outside $O(X\exp(-cT/D))$ exceptions. The statement gives a vanishing exceptional proportion whenever $D=o(T)$ in this range.
 
 The moderate-deviation conclusion holds **simultaneously** for all the indicated $u$ outside $O(X\exp(-c'\min_u G))$ exceptions. The continuum gives only $O((\log T)^{3/2})$ integer pairs $(s_0,H)$. For each realized pair, apply the estimate at one $u$ within a factor two of the supremum of $G$ for that pair. The counted shifts depend only on the pair. The union loss is absorbed by reducing the exponent constant since $\min_u G=T^{1/2-o(1)}$.
@@ -228,7 +228,7 @@ $$
  B_X=T^v W_0^{-\kappa}.
 $$
 
-For $\exp(-\sqrt{W_0})\le z\le1$, at least $c z^{-q}$ different shifts $j\in[zB_X,4zB_X)$ have $\tau(n-j)>2j$ for all but $O(X\exp(-c z^{-q}))$ centres. This holds on the progressions of Section 5. In particular it bounds the lower tail of the maximum excess $F(n)=\max_{1\le j<n}(\tau(n-j)-j)$ at $zB_X$ for $n\ge2$.
+For each $\exp(-\sqrt{W_0})\le z\le1$, at least $c z^{-q}$ different shifts $j\in[zB_X,4zB_X)$ have $\tau(n-j)>2j$ for all but $O(X\exp(-c z^{-q}))$ centres. This holds on the progressions of Section 5. In particular it bounds the lower tail of the maximum excess $F(n)=\max_{1\le j<n}(\tau(n-j)-j)$ at $zB_X$ for $n\ge2$.
 
 Indeed set $x=\log(1/z)$, $D=Tz^q$ and $a=\log_2(zB_X)/L$. Here $L=W_0-qx$ and $a=A+O(W_0^{-1/2})$, so $H=1$ for large $X$. Since $A(1-\theta)=1$ and $f'(A)=-\theta$,
 
@@ -241,7 +241,7 @@ It follows that $M\asymp z^{-q}=T/D$. The selected block lies inside the asserte
 
 ## 7. A single bound across all lower thresholds
 
-Let $p=1/(2(v-\log 2))$. For every $0<z\le 1$, in the same progressions,
+Let $p=1/(2(v-\log 2))$. Uniformly for each $0<z\le 1$, in the same progressions,
 
 $$
  \#\{n\in I:n\ge 2,\ F(n)\le zB_X\}

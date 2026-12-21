@@ -29,7 +29,7 @@ $$
  \Pr(F_r(n)>z B_r)\ll_\delta z^{-h},\qquad z\ge 1. \tag{R2}
 $$
 
-Consequently the scale $B_r$ is tight on both sides for every such sequence of ranks. For $Z_r=\max(1,F_r(n))$ on $(X,2X]$ and each fixed real $p<\log_2 b_\delta-1$,
+Consequently the scale $B_r$ is tight on both sides on $(X,2X]$ for every such sequence of ranks. For $Z_r=\max(1,F_r(n))$ on $(X,2X]$ and each fixed real $p<\log_2 b_\delta-1$,
 
 $$
  \mathbb E Z_r^p\asymp_{p,\delta} B_r^p. \tag{R3}
@@ -105,7 +105,7 @@ $$
  N_r(X)\asymp_\delta \frac{rX}{B_r}.
 $$
 
-For the lower bound (R1) gives $U(n)\ge r$ on at least half the centres, by taking a sufficiently small fixed $z$ with $zB_r>2$. At height $Y=A B_r$, the proof of (R2) bounds the total number of pairs $(m,n)$ with excess $m+\tau(m)-n>Y$ by $O_\delta(rX A^{-h})$. A sufficiently large fixed $A$ makes this less than $rX/4$. Thus at least $rX/4$ incidences in any cover have excess in $(2,Y]$, and any one origin contributes at most $Y$ such incidences.
+For the lower bound (R1) gives $U(n)\ge r$ on at least half the centres, by taking a sufficiently small fixed $z$ with $zB_r>2$. At height $Y=A B_r$, the proof of (R2) bounds the total number of pairs $(m,n)$ with $X<n\le 2X$, $1\le m<n$ and excess $m+\tau(m)-n>Y$ by $O_\delta(rX A^{-h})$. A sufficiently large fixed $A$ makes this less than $rX/4$. Thus at least $rX/4$ incidences in any cover have excess in $(2,Y]$, and any one origin contributes at most $Y$ such incidences.
 
 For the upper bound apply the covering argument of Ruiz Hortal. Start at $x_1=X+1$. At step $i$ take the $r$ origins giving largest excesses at $x_i$, omitting any excess below 3. Advance to $x_{i+1}=x_i+g(x_i)$ with $g(x)=\max(1,F_r(x)-2)$. Stop when the next point exceeds $2X$. Each step meets the demand up to but excluding the next point, since either it advances by one or all $r$ origins remain active throughout. Keep the union of the selected intervals.
 
