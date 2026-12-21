@@ -50,7 +50,7 @@ For each remaining prime up to 1021 there is a table indexed by $t\bmod p$. Init
 
 ### Arithmetic and limits
 
-The indices and strides use unsigned 64-bit arithmetic. Even the largest padded word start is below $6\cdot10^{17}$ for either traversal. During lifting $uM<10^{18}$. The final multiplication by $M$ and the endpoint divisions use unsigned 128-bit arithmetic. The GPU computes residues by taking the high half of $t\lfloor2^{64}/p\rfloor$. This quotient underestimates $\lfloor t/p\rfloor$ by zero or one, since $t<2^{64}$. One conditional subtraction thus suffices. The host uses ordinary remainder for checking the output against the remaining 159 primes.
+The multiplier and its strides use unsigned 64-bit arithmetic. Thread and output indices use 32 bits within the launch limits below. Even the largest padded word start is below $6\cdot10^{17}$ for either traversal. During lifting $uM<10^{18}$. The final multiplication by $M$ and the endpoint divisions use unsigned 128-bit arithmetic. The GPU computes residues by taking the high half of $t\lfloor2^{64}/p\rfloor$. This quotient underestimates $\lfloor t/p\rfloor$ by zero or one, since $t<2^{64}$. One conditional subtraction thus suffices. The host uses ordinary remainder for checking the output against the remaining 159 primes.
 
 Each launch has at most $8192\cdot14\cdot128\cdot64=939524096$ possible bits. The unsigned 32-bit atomic output counter cannot wrap. Exceeding storage for $2^{22}$ results aborts the run. The two per-class checksums are deliberately taken modulo $2^{64}$. They are diagnostics and are never used to reject a candidate.
 
