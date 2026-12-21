@@ -14,3 +14,23 @@ and the [formal statement](https://github.com/google-deepmind/formal-conjectures
 ## Next step
 
 Derive the wheel independently, measure stronger filters, and replay a known nonempty control before starting new intervals. Seek an argument for unbounded n in parallel.
+
+## Domain and control
+
+R110 packs about 7.7 trillion 64-bit words across 960 intervals. The experiment in
+`wheels.py` compares the effect of prime powers and additional primes on the work.
+The largest wheel tested reduces word count but requires many more lifts. We chose
+a 2⁴·3·5·17·19·23 wheel on the multiplier and folded 29, 31, 37, 41 into the starts.
+This gives 2,544,970,441,360 words. A second traversal swaps 41 for 43, producing
+different words but the same intended post-sieve population. The original source
+was inspected for method and timings. Our scanner is a fresh implementation.
+
+`domain.py` and `confirm.cpp` generated identical rows by solving linear congruences
+and enumerating gcd values, respectively. A serial host run agreed with the 4090
+on the first two new rows. Both recovered the old fallback
+12775179483099273960720 in a one-row control. Its k=14 test succeeds with
+g=266 and a nonsquare composite cofactor. This checks only one row of earlier work.
+
+The scanner and generator were pinned at db3f71d. Next step is to compare both
+complete logs with the independent counts and reconcile every exceptional case.
+The analytic approach studies the number of large violations in moving bands.
