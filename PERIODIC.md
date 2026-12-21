@@ -1,6 +1,8 @@
 # How many actual violations remain among all small-divisor survivors?
 
-Here we address the comparison raised in [Ruiz Hortal, survey, §5, p. 24](https://www.alphaxiv.org/abs/2612.erdos-divisor-function-partial-results.pdf).
+**Alternative argument.** [Foundation-0, Endpoint.md](https://github.com/Foundation-0/math0/blob/ca16aab2febb907aac79e873262db78d5e55801a/studies/erdos-open-progress/erdos-647/sieve/Endpoint.md) gives a stronger survivor lower bound on $(X,2X]$ for a stronger smooth-divisor test, reaching $U\le c\sqrt T$. Combined with [AP.md](https://github.com/Foundation-0/math0/blob/ca16aab2febb907aac79e873262db78d5e55801a/studies/erdos-open-progress/erdos-647/sieve/AP.md) it also gives a relative comparison there after reducing $c$. The argument below treats arbitrary translates in a smaller range. We include it to explain the limitation of small-divisor filters.
+
+Here we address the comparison raised in [Ruiz Hortal, survey, §5, p. 24](https://www.alphaxiv.org/abs/2612.erdos-divisor-function-partial-results).
 Our cutoff is smaller than the critical scale in [Ruiz Hortal, *The cost of detecting divisor barriers by congruences*, §§1, 2, 5–7](https://www.alphaxiv.org/abs/2612.divisor-barriers-congruence-tests). That paper constructs subfamilies with genuine failures and studies the first genuine success in a subfamily.
 We borrow the periodic test, label exposure and stopped congruence expansion ideas. The point here is a **relative** bound with the entire set of survivors as denominator. The proof does not assume either paper's theorems.
 

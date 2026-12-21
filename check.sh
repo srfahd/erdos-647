@@ -11,3 +11,5 @@ for p in 41 43; do
 done
 python3 audit.py
 python3 shifts.py
+python3 elementary.py >build/factors.json
+cmp results/factors.json build/factors.json
